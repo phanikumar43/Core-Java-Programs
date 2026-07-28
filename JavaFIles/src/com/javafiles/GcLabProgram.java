@@ -51,8 +51,8 @@ public class GcLabProgram {
 		A2 a1=new A2();
 		B2 b1=new B2();
 
-		a1.b=b1;
-		b1.a=a1;
+//		a1.b=b1;
+//		b1.a=a1;
 		
 		a1=null;
 		b1=null;
