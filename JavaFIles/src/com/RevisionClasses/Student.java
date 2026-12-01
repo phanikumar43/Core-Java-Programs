@@ -9,6 +9,9 @@ package com.RevisionClasses;
 //	  To initialize the default data instead of JVM initializing 
 // 	  we need to create and initialize data using no-arg constructor
 
+// Ans-2:-
+//	  Because, if the class contains any parameterized constructors then java compiler will not provide any default constructor
+//	  In such cases, if we want to create normal Object without passing any values we must need to create no-arg constructor
 public class Student {
 
 	// Instance data
