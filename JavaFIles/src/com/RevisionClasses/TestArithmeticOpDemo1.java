@@ -13,7 +13,7 @@ public class TestArithmeticOpDemo1 {
 		System.out.println("Enter First Number: ");
 		float a1 = sc.nextFloat();
 
-		System.out.println("Enter First Number: ");
+		System.out.println("Enter Second Number: ");
 		double a2 = sc.nextDouble();
 
 		double sum = addition(a1, a2);
