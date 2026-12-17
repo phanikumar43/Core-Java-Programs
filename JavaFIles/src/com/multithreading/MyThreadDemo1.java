@@ -1,0 +1,30 @@
+package com.multithreading;
+
+public class MyThreadDemo1 extends Thread {
+
+	public static void main(String[] args) {
+		System.out.println("Main Method Started");
+		System.out.println(Thread.currentThread());
+
+		MyThreadDemo1 m = new MyThreadDemo1();
+		/// start() causes this thread to begin execution The Java Compiler Machine
+		/// Calls the run method of this thread
+		m.start();
+
+		for (int i = 0; i <= 10; i++) {
+			System.out.println("Main " + i);
+		}
+
+		System.out.println("Main Method Ended");
+	}
+
+	@Override
+	public void run() {
+		System.out.println(Thread.currentThread());
+
+		for (int i = 0; i <= 10; i++) {
+			System.out.println("Run " + i);
+		}
+
+	}
+}
