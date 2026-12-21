@@ -25,6 +25,5 @@ public class MyThreadDemo1 extends Thread {
 		for (int i = 0; i <= 10; i++) {
 			System.out.println("Run " + i);
 		}
-
 	}
 }
