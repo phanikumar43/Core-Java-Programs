@@ -1,6 +1,9 @@
 package com.multithreading;
 
-public class MyThreadDemo1 extends Thread {
+///Java Does not support multiple Inheritance
+///If we extends Thread class, we will be missing one of the concept of OOPS
+/// Which is Inheritance
+public class MyThreadDemo1 extends Thread{
 
 	public static void main(String[] args) {
 		System.out.println("Main Method Started");
