@@ -1,8 +1,8 @@
 package com.multithreading;
 
-///extends thread & implements Runnable which approach is best ?
-/// Ans:-Implements Runnable is the best option 
-/// because extends Threads will stop Inheritance Benefits
+/// extends thread & implements Runnable which approach is best ?
+/// Ans:-Implements Runnable is the best option because extends Threads will stop
+/// Inheritance Benefits
 
 public class MyThreadDemo2 extends Test implements Runnable {
 
@@ -18,6 +18,10 @@ public class MyThreadDemo2 extends Test implements Runnable {
 		}
 
 		System.out.println("Main Method Ended");
+	}
+
+	public void run(int i) {
+		System.out.println("Hello: " + i);
 	}
 
 	@Override
