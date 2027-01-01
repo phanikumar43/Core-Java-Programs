@@ -1,7 +1,9 @@
-//Date:-18-09-226
+//Date:-18-09-2026
 //Class Program
 //Write a Program to print the ages using arrays
 package com.arrays;
+
+import java.util.List;
 
 public class Arrays {
 
@@ -39,6 +41,11 @@ public class Arrays {
 			System.out.println("Ages is: " + a);
 		}
 		System.out.println("------------------------------");
+	}
+
+	public static List<Integer> asList(int i, int j, int k, int l, int m) {
+		// TODO Auto-generated method stub
+		return null;
 	}
 
 }
